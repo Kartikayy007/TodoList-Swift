@@ -1,30 +1,30 @@
 # To Do List iOS App
 
-Приложение для управления списком задач, разработанное с использованием VIPER архитектуры.
+An application for managing a task list, developed using VIPER architecture.
 
-## Функциональность
+## Functionality
 
-- Отображение списка задач
-- Добавление новых задач
-- Редактирование существующих задач
-- Удаление задач
-- Поиск по задачам
-- Отметка задач как выполненных
-- Загрузка данных с API при первом запуске
-- Локальное хранение в CoreData
-- Многопоточная обработка операций
+- Display task list
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Search through tasks
+- Mark tasks as completed
+- Load data from API on first launch
+- Local storage in CoreData
+- Multi-threaded operation processing
 
-## Архитектура
+## Architecture
 
-Приложение построено с использованием **VIPER архитектуры**:
+The application is built using **VIPER architecture**:
 
-- **View** - SwiftUI представления
-- **Interactor** - бизнес-логика и работа с данными
-- **Presenter** - управление данными между View и Interactor
-- **Entity** - модели данных (CoreData)
-- **Router** - навигация между экранами
+- **View** - SwiftUI views
+- **Interactor** - business logic and data work
+- **Presenter** - data management between View and Interactor
+- **Entity** - data models (CoreData)
+- **Router** - navigation between screens
 
-## Структура проекта
+## Project Structure
 
 ```
 To Do List/
@@ -61,38 +61,31 @@ To Do List/
 └── To_Do_ListApp.swift
 ```
 
-## Скриншоты
+## Screenshots
+<p float="left"> <img src="screenshots/Screen-1.png" width="200" /> <img src="screenshots/Screen-2.png" width="200" /> <img src="screenshots/Screen-3.png" width="200" /> <img src="screenshots/Screen-4.png" width="200" /> <img src="screenshots/Screen-5.png" width="200" /> </p>
 
-<p float="left">
-  <img src="screenshots/Screen-1.png" width="200" />
-  <img src="screenshots/Screen-2.png" width="200" />
-  <img src="screenshots/Screen-3.png" width="200" />
-  <img src="screenshots/Screen-4.png" width="200" />
-  <img src="screenshots/Screen-5.png" width="200" />
-</p>
+*Main screen -  Add task -  Editing -  Context menu -  Search*
 
-*Главный экран • Добавление задачи • Редактирование • Контекстное меню • Поиск*
-
-## Технические требования
+## Technical Requirements
 
 - iOS 15.0+
 - Xcode 15.0+
 - Swift 5.9+
 - SwiftUI
 - CoreData
-- URLSession для сетевых запросов
+- URLSession for network requests
 
 ## API
 
-Приложение использует [DummyJSON API](https://dummyjson.com/todos) для загрузки начальных данных.
+The application uses [DummyJSON API](https://dummyjson.com/todos) for loading initial data.
 
-## Установка и запуск
+## Installation and Launch
 
-1. Клонируйте репозиторий
-2. Откройте проект в Xcode 15
-3. Выберите симулятор или устройство
-4. Нажмите Run (⌘+R)
+1. Clone the repository
+2. Open the project in Xcode 15
+3. Select simulator or device
+4. Press Run (⌘+R)
 
-## Тестирование
+## Testing
 
-Проект включает Unit тесты для основных компонентов VIPER архитектуры: 
+The project includes Unit tests for main components of VIPER architecture:
